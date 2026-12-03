@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Live Web App
+    url: https://course-grade-calculator-25s.web.app
+    about: Try the live Course Grade Calculator web app before filing an issue.
